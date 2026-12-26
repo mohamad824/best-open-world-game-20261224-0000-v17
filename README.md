@@ -5,6 +5,7 @@
 [![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v16/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 v16 stronger hero anime open-world action RPG — AETHERIA — Song of the Skybound Isles. Wide multi-district city (market plaza, harbour+lake+lighthouse, residential west, castle hill, bell temple, dominant diagonal river, two bridges, 90+ NPCs), elemental boss arena (Aurelion, Warden of Tides), plus map and inventory diorama shots. Controlled stage dioramas rendered with Three.js r125.
+AETHERIA v17 cover-first rebuild with large hero, living town, dominant water.
 
 Systems: 5 biomes, 8 chapters ringing the Eight Bells, 3 boss types, horse/boat/cart mounts plus glide/swim/climb, crafting, 4-path skill tree, inventory rarity grid, minimap with fog-of-war.
 
